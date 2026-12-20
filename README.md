@@ -2,6 +2,11 @@
 
 واجهة Next.js (App Router) لنظام إدارة المخازن والمالية.
 
+> **لا يوجد عرض عام (no public demo):** هذا نظام العميل نفسه وليس تطبيقًا تجريبيًا. شغّله محليًا كما هو موضح أدناه مع الـ backend.
+
+**Live demo:** none, on purpose. This is the client's own system. Run it locally against `be-Jammaz` (steps below).
+
+
 ## المكدّس (Stack)
 
 - **Next.js 16** (App Router) + **React 19**
